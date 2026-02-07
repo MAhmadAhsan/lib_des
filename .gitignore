@@ -1,0 +1,17 @@
+# Ignore Object files
+*.o
+
+# Ignore Libraries
+*.a
+*.so
+*.dylib
+*.dll
+
+# Ignore Executables
+unit_test
+test_bin
+*.exe
+*.out
+
+# Ignore OS specific files
+.DS_Store
