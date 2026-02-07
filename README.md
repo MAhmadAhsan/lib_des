@@ -40,7 +40,7 @@ Unlike naive implementations that rely on large, slow lookup tables for bit perm
 ├── libdes.a # Compiled static library
 └── Makefile # Build automation
 ```
-## 🛠️ Build Instructions
+## Build Instructions
 
 ### Prerequisites
 * GCC (GNU Compiler Collection)
